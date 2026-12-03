@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Great Question provides a unified UX research platform that streamlines participant recruitment, scheduling, interview execution, and insight synthesis. It integrates AI‑assisted analysis, survey tools, and prototype testing into a single secure repository, enabling teams to recruit, conduct, and analyze studies at scale. Founded in 2020 and headquartered in Oakland, CA, the company serves enterprise software customers and offers SOC 2 Type II, GDPR, and HIPAA compliance.
+Great Question provides an all-in-one UX research platform used by over 300 teams to recruit participants, run studies, and turn insights into product decisions. The platform enables user research, usability testing, and feedback collection, helping product teams build better experiences through data-driven insights and participant management.
 
-**Areas:** Company · UX Research · Enterprise Software · AI · SaaS
+**Areas:** UX Research · User Research · Platform · Participant Recruitment · Feedback
 
 ## Great Question on APIs.io
 
@@ -94,7 +94,7 @@ Published plans, tiers and prices.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.greatquestion.com)
+- [Website](https://www.greatquestion.com/)
 - [Pricing](https://www.greatquestion.com/pricing)
 - [Blog](https://www.greatquestion.com/blog)
 - [Security](https://www.greatquestion.com/features/security)
@@ -104,7 +104,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 23.7** — emerging · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 24.0** — emerging · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
@@ -146,7 +146,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/great-question/](https://apis.io/providers/great-question/).
 
